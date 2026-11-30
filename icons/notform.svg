@@ -1,0 +1,86 @@
+<svg
+  width="8em"
+  height="8em"
+  viewBox="0 0 24 24"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <style>
+    svg {
+      color: black;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      svg {
+        color: white;
+      }
+    }
+  </style>
+
+  <rect
+    x="0.5"
+    y="0.5"
+    width="23"
+    height="3"
+    rx="0.3"
+    stroke="currentColor"
+    stroke-opacity="0.5"
+    stroke-width="0.3"
+  />
+
+  <rect
+    x="0.5"
+    y="4.3"
+    width="23"
+    height="3"
+    rx="0.3"
+    fill="currentColor"
+    fill-opacity="0.12"
+    stroke="currentColor"
+    stroke-opacity="0.75"
+    stroke-width="0.3"
+  />
+
+  <rect
+    x="1"
+    y="5.7"
+    width="8"
+    height="0.3"
+    rx="0.2"
+    fill="currentColor"
+    fill-opacity="0.5"
+  />
+
+  <rect
+    x="0.5"
+    y="8.6"
+    width="23"
+    height="3"
+    rx="0.3"
+    stroke="currentColor"
+    stroke-opacity="0.5"
+    stroke-width="0.3"
+  />
+
+  <rect
+    x="0.5"
+    y="12.9"
+    width="9.9"
+    height="3"
+    rx="0.3"
+    fill="currentColor"
+    fill-opacity="0.2"
+    stroke="currentColor"
+    stroke-width="0.2"
+  />
+
+  <rect
+    x="2.2"
+    y="14.3"
+    width="5.5"
+    height="0.4"
+    rx="0.2"
+    fill="currentColor"
+    fill-opacity="0.85"
+  />
+</svg>

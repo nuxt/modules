@@ -1,0 +1,18 @@
+name: notform
+description: Vue Forms Without the Friction
+repo: favorodera/notform#main/packages/nuxt
+npm: '@notform/nuxt'
+icon: notform.svg
+github: https://github.com/favorodera/notform
+website: https://notform.favorodera.dev/
+learn_more: https://notform.favorodera.dev/docs/getting-started/nuxt-module
+category: Forms & Validation
+type: 3rd-party
+maintainers:
+  - name: Favour  Emeka
+    github: favorodera
+    twitter: favorodera
+    avatar: https://avatars.githubusercontent.com/favorodera?v=4
+compatibility:
+  nuxt: '>=4.0.0'
+  requires: {}
