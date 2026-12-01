@@ -4,7 +4,7 @@ repo: bestkolobok/nuxt-jsoneditor
 npm: nuxt-jsoneditor
 icon: nuxt-jsoneditor.png
 github: https://github.com/bestkolobok/nuxt-jsoneditor
-website: https://github.com/bestkolobok/nuxt-jsoneditor
+website: https://bestkolobok.github.io/vue3-jsoneditor/
 learn_more: https://github.com/bestkolobok/nuxt-jsoneditor
 category: UI Components
 type: 3rd-party
