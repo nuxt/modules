@@ -1,5 +1,5 @@
 name: jsoneditor
-description: UI tool for managing JSON data
+description: JSON editor component with tree, text and table modes
 repo: bestkolobok/nuxt-jsoneditor
 npm: nuxt-jsoneditor
 icon: nuxt-jsoneditor.png
