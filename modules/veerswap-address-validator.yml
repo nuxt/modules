@@ -1,0 +1,17 @@
+name: veerswap-address-validator
+description: Multi-chain cryptocurrency address format and Memo/Destination Tag validation module
+repo: naonao7k7k-cloud/multichain-memo-address-validator
+npm: nuxt-veerswap-address-validator
+icon: ''
+github: https://github.com/naonao7k7k-cloud/multichain-memo-address-validator
+website: https://veerswap.com/
+learn_more: https://veerswap.com/guides/usdt-trc20-vs-erc20
+category: Security
+type: 3rd-party
+maintainers:
+  - name: VeerSwap
+    github: naonao7k7k-cloud
+    twitter: veerswap
+compatibility:
+  nuxt: ^3.0.0 || ^4.0.0
+  requires: {}
