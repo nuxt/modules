@@ -1,0 +1,16 @@
+name: paperpic
+description: 'Document scanner and image viewer: straighten, crop and clean up photos of documents, and read them with zoom.'
+repo: paperpic/paperpic#main/packages/nuxt
+npm: '@paperpic/nuxt'
+icon: paperpic.svg
+github: https://github.com/paperpic/paperpic
+website: https://paperpic.dev
+learn_more: https://paperpic.dev/reference/nuxt
+category: Images & Media
+type: 3rd-party
+maintainers:
+  - name: Marco Caparrós
+    github: Unlooper
+compatibility:
+  nuxt: '>=4.0.0'
+  requires: {}
