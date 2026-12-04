@@ -8,12 +8,13 @@ icon: yuva.svg
 github: https://github.com/productdevbook/yuva
 website: https://useyuva.com
 learn_more: https://useyuva.com/docs/widget/
-category: UI
+category: Widgets & Embeds
 type: 3rd-party
 maintainers:
   - name: Wind
     github: productdevbook
     twitter: productdevbook
+    bluesky: productdevbook.com
 compatibility:
   nuxt: '>=3.15.0'
   requires: {}

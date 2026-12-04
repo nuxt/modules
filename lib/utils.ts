@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process'
 import { basename, extname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { ofetch } from 'ofetch'
-import { compare, findMinimumForRange, isGreaterThanOrEqual, normalizeRange, satisfies } from 'verkit'
+import { compare, findMinimumForRange, isGreaterThanOrEqual, normalizeRange, rangesIntersect } from 'verkit'
 import type { Packument } from '@npm/types'
 
 export const rootDir = fileURLToPath(new URL('..', import.meta.url))
@@ -17,8 +17,8 @@ export const sleep = (ms: number) => new Promise(resolve => setTimeout(resolve, 
 export const FETCH_DELAY = 100 // ms between requests
 
 /** Names of the modules whose yml files differ between `ref` and the working tree. */
-export function getChangedModuleNames(ref: string): string[] {
-  const output = execFileSync('git', ['diff', '--name-only', '--diff-filter=d', `${ref}...HEAD`, '--', 'modules'], {
+export function getChangedModuleNames(ref: string, diffFilter: string = 'd'): string[] {
+  const output = execFileSync('git', ['diff', '--name-only', `--diff-filter=${diffFilter}`, `${ref}...HEAD`, '--', 'modules'], {
     cwd: rootDir,
     encoding: 'utf8',
   })
@@ -410,13 +410,19 @@ export function mergeCompatibilityRanges(ranges: string[]): string {
 export const deduplicateCompatibilityRanges = mergeCompatibilityRanges
 
 /**
+ * Check that a module name is lowercase and only uses letters, numbers, hyphens and dots
+ */
+export function isValidModuleName(name: string): boolean {
+  return /^[a-z0-9]+(?:[-.][a-z0-9]+)*$/.test(name)
+}
+
+/**
  * Check if a compatibility range includes Nuxt 4.x
  */
 export function isNuxt4Compatible(range: string): boolean {
   if (!range) return false
   try {
-    // Test against a Nuxt 4 version
-    return satisfies('4.0.0', range)
+    return rangesIntersect(range, '^4.0.0')
   }
   catch {
     return false
