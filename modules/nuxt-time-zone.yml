@@ -17,5 +17,5 @@ maintainers:
     twitter: _onmax
     bluesky: onmax.bsky.social
 compatibility:
-  nuxt: '>=4.0.0'
+  nuxt: '>=4.6.0'
   requires: {}
