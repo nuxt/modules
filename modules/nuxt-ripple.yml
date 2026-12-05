@@ -1,5 +1,7 @@
 name: nuxt-ripple
-description: Adds lightweight, configurable ripple effects to interactive elements using a framework-agnostic TypeScript engine.
+description: >-
+  Adds lightweight, configurable ripple effects to interactive elements using a
+  framework-agnostic TypeScript engine.
 repo: m-sam-mohamadi/nuxt-ripple
 npm: '@msammohamadi/nuxt-ripple'
 icon: ''
@@ -9,7 +11,7 @@ learn_more: ''
 category: Animation
 type: 3rd-party
 maintainers:
-  - name: m-sam-mohamadi
+  - name: m.sam
     github: m-sam-mohamadi
 compatibility:
   nuxt: '>=3.15.0'
