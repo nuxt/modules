@@ -1,0 +1,21 @@
+name: glosslint
+description: >-
+  Lint product terms in Vue, TypeScript and @nuxtjs/i18n locale files against a
+  glossary, through @nuxt/eslint.
+repo: words-with-agents/glosslint
+npm: glosslint
+icon: glosslint.svg
+github: https://github.com/words-with-agents/glosslint
+website: https://glosslint.loadsheet.dev
+learn_more: https://glosslint.loadsheet.dev/integrations/nuxt
+category: Devtools
+type: 3rd-party
+maintainers:
+  - name: Max
+    github: onmax
+    avatar: https://avatars.githubusercontent.com/u/22072217?v=4
+    twitter: _onmax
+    bluesky: onmax.bsky.social
+compatibility:
+  nuxt: '>=4.0.0'
+  requires: {}
