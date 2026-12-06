@@ -1,0 +1,18 @@
+name: paymos
+description: >-
+  Official Paymos stablecoin payment integration for Nuxt (USDT, USDC, USD1,
+  DAI, and XAUT across 13 networks).
+repo: Paymos-labs/nuxt-paymos
+npm: '@paymos/nuxt'
+icon: paymos.svg
+github: https://github.com/Paymos-labs/nuxt-paymos
+website: https://paymos.io
+learn_more: https://paymos.io/docs/overview
+category: Ecommerce & Payments
+type: 3rd-party
+maintainers:
+  - name: Paymos Labs
+    github: paymos-dev
+compatibility:
+  nuxt: '>=3.0.0'
+  requires: {}
