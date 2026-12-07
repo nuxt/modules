@@ -12,7 +12,7 @@ learn_more: https://alikhalilll.github.io/ali-nuxt-toolkit/ui/ghost-skeleton
 category: UI Components
 type: 3rd-party
 maintainers:
-  - name: Ali Khalil
+  - name: Ali Khalill
     github: alikhalilll
 compatibility:
   nuxt: '>=3.0.0'
