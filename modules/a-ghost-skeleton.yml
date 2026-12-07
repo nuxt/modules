@@ -1,0 +1,19 @@
+name: a-ghost-skeleton
+description: >-
+  Measured skeleton loaders that capture a component's real rendered geometry —
+  background, border, radius, box-shadow, text lines, and media boxes — and
+  replay it as a pixel-faithful placeholder with zero cumulative layout shift.
+repo: alikhalilll/ali-nuxt-toolkit#master/packages/ui-components/AGhostSkeleton
+npm: '@alikhalilll/a-ghost-skeleton'
+icon: a-ghost-skeleton.svg
+github: https://github.com/alikhalilll/ali-nuxt-toolkit
+website: https://alikhalilll.github.io/ali-nuxt-toolkit/ui/ghost-skeleton
+learn_more: https://alikhalilll.github.io/ali-nuxt-toolkit/ui/ghost-skeleton
+category: UI Components
+type: 3rd-party
+maintainers:
+  - name: Ali Khalill
+    github: alikhalilll
+compatibility:
+  nuxt: '>=3.0.0'
+  requires: {}
