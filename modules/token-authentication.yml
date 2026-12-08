@@ -1,0 +1,16 @@
+name: token-authentication
+description: Token Authentication for Nuxt Server APIs
+repo: rrd108/nuxt-token-authentication
+npm: nuxt-token-authentication
+icon: ''
+github: https://github.com/rrd108/nuxt-token-authentication
+website: https://github.com/rrd108/nuxt-token-authentication
+learn_more: ''
+category: Authentication
+type: 3rd-party
+maintainers:
+  - name: rrd108
+    github: rrd108
+compatibility:
+  nuxt: '>=3.0.0'
+  requires: {}
