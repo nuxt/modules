@@ -2,7 +2,7 @@ name: token-authentication
 description: Token Authentication for Nuxt Server APIs
 repo: rrd108/nuxt-token-authentication
 npm: nuxt-token-authentication
-icon: ''
+icon: token-authentication.png
 github: https://github.com/rrd108/nuxt-token-authentication
 website: https://github.com/rrd108/nuxt-token-authentication
 learn_more: ''
