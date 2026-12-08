@@ -9,8 +9,10 @@ learn_more: ''
 category: Authentication
 type: 3rd-party
 maintainers:
-  - name: rrd108
+  - name: rrd
     github: rrd108
+    twitter: radharadhya
+    bluesky: rrd108.bsky.social
 compatibility:
   nuxt: '>=3.0.0'
   requires: {}
