@@ -1,0 +1,15 @@
+name: hibira
+description: Realtime composables for Hibira and other Pusher-compatible servers - channels, events, presence, client events and LLM streaming, plus server utils
+repo: hibira-io/nuxt
+npm: '@hibira-io/nuxt'
+github: https://github.com/hibira-io/nuxt
+website: https://hibira.io/guides/nuxt
+learn_more: https://hibira.io
+category: Realtime
+type: 3rd-party
+maintainers:
+  - name: Hibira
+    github: hibira-io
+compatibility:
+  nuxt: '>=3.0.0'
+  requires: {}
