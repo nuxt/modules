@@ -9,10 +9,9 @@ learn_more: ''
 category: Devtools
 type: 3rd-party
 maintainers:
-  - name: RedStar071
+  - name: RedStar
     github: RedStar071
     twitter: redstar071
-    
 compatibility:
   nuxt: ^4.6.0 || ^5.0.0
   requires: {}
