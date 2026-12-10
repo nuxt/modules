@@ -4,7 +4,7 @@ description: >-
   issues: ESLint rules in your editor and a 0-100 score in the dev server.
 repo: cnkbekir/nuxt-ui-scan
 npm: nuxt-ui-scan
-icon: ''
+icon: nuxt-ui-scan.svg
 github: https://github.com/cnkbekir/nuxt-ui-scan
 website: https://cnkbekir.github.io/nuxt-ui-scan/
 learn_more: https://cnkbekir.github.io/nuxt-ui-scan/rules
