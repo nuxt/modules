@@ -1,0 +1,18 @@
+name: nuxt-ui-scan
+description: >-
+  Audit Nuxt UI apps for accessibility, form, loading-state and production
+  issues: ESLint rules in your editor and a 0-100 score in the dev server.
+repo: cnkbekir/nuxt-ui-scan
+npm: nuxt-ui-scan
+icon: ''
+github: https://github.com/cnkbekir/nuxt-ui-scan
+website: https://cnkbekir.github.io/nuxt-ui-scan/
+learn_more: https://cnkbekir.github.io/nuxt-ui-scan/rules
+category: Devtools
+type: 3rd-party
+maintainers:
+  - name: Bekir Çankaya
+    github: cnkbekir
+compatibility:
+  nuxt: '>=3.0.0'
+  requires: {}
