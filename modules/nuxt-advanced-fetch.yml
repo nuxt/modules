@@ -1,10 +1,12 @@
 name: nuxt-advanced-fetch
-description: Global and per-call interceptors for Nuxt $fetch with composable handler management, execution order control, and isolated API client instances.
+description: >-
+  Global and per-call interceptors for Nuxt $fetch with composable handler
+  management, execution order control, and isolated API client instances.
 repo: Daisigu/nuxt-advanced-fetch
 npm: nuxt-advanced-fetch
 icon: ''
 github: https://github.com/Daisigu/nuxt-advanced-fetch
-website: ''
+website: https://github.com/Daisigu/nuxt-advanced-fetch
 learn_more: ''
 category: API & Data Fetching
 type: 3rd-party
