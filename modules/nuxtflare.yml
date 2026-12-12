@@ -1,5 +1,7 @@
 name: nuxtflare
-description: Zero-config Cloudflare Edge Platform — D1 + Drizzle ORM, Auth, R2, KV, Realtime, Email, Queues & Workers AI.
+description: >-
+  Zero-config Cloudflare Edge Platform — D1 + Drizzle ORM, Auth, R2, KV,
+  Realtime, Email, Queues & Workers AI.
 repo: nuxtflare/nuxtflare
 npm: nuxtflare
 icon: nuxtflare.svg
