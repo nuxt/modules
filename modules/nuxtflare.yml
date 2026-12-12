@@ -1,0 +1,16 @@
+name: nuxtflare
+description: Zero-config Cloudflare Edge Platform — D1 + Drizzle ORM, Auth, R2, KV, Realtime, Email, Queues & Workers AI.
+repo: nuxtflare/nuxtflare
+npm: nuxtflare
+icon: nuxtflare.svg
+github: https://github.com/nuxtflare/nuxtflare
+website: https://nuxtflare.mrkaashee.workers.dev
+learn_more: https://nuxtflare.mrkaashee.workers.dev/docs/getting-started
+category: Backend & Database
+type: 3rd-party
+maintainers:
+  - name: mrkaashee
+    github: mrkaashee
+compatibility:
+  nuxt: '>=5.0.0-0'
+  requires: {}
