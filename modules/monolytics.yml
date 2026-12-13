@@ -1,0 +1,16 @@
+name: monolytics
+description: Add Monolytics session replay and on-site surveys to every page
+repo: monolytics/monolytics-nuxt-module#main/package
+npm: '@monolytics/nuxt'
+icon: monolytics.svg
+github: https://github.com/monolytics/monolytics-nuxt-module
+website: https://monolytics.app/integrations/nuxt/
+learn_more: https://monolytics.app/
+category: Analytics
+type: 3rd-party
+maintainers:
+  - name: monolytics
+    github: monolytics
+compatibility:
+  nuxt: '>=3.3.0'
+  requires: {}
