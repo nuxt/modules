@@ -11,8 +11,10 @@ learn_more: https://hamur.dev/nuxt
 category: UI Components
 type: 3rd-party
 maintainers:
-  - name: productdevbook
+  - name: Wind
     github: productdevbook
+    twitter: productdevbook
+    bluesky: productdevbook.com
 compatibility:
   nuxt: '>=4.7.1'
   requires: {}
