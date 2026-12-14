@@ -14,5 +14,5 @@ maintainers:
   - name: Eugene Balabai
     github: EugeneBalabai
 compatibility:
-  nuxt: ^3.0.0 || ^4.0.0
+  nuxt: ^3.12.3 || ^4.0.0
   requires: {}
