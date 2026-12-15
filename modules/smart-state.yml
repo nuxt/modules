@@ -1,13 +1,13 @@
 name: smart-state
 description: >-
-  useState persisted to cookies, localStorage or sessionStorage: SSR-safe
-  hydration, server-side cookie writes, cross-tab sync, TTL, versioned
-  migrations and schema validation.
-repo: LuigiDavideMicca/nuxt-smart-state
-npm: nuxt-smart-state
+  useState persisted to cookies, localStorage, sessionStorage or IndexedDB:
+  SSR-safe hydration, server-side cookie writes, cross-tab sync, TTL,
+  versioned migrations and schema validation.
+repo: LuigiDavideMicca/smart-state#main/packages/nuxt
+npm: '@smart-state/nuxt'
 icon: ''
-github: https://github.com/LuigiDavideMicca/nuxt-smart-state
-website: https://github.com/LuigiDavideMicca/nuxt-smart-state
+github: https://github.com/LuigiDavideMicca/smart-state
+website: https://nuxt-smart-state.luigimicca.com
 learn_more: ''
 category: State Management
 type: 3rd-party
