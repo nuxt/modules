@@ -1,8 +1,8 @@
 name: smart-state
 description: >-
   useState persisted to cookies, localStorage, sessionStorage or IndexedDB:
-  SSR-safe hydration, server-side cookie writes, cross-tab sync, TTL,
-  versioned migrations and schema validation.
+  SSR-safe hydration, server-side cookie writes, cross-tab sync, TTL, versioned
+  migrations and schema validation.
 repo: LuigiDavideMicca/smart-state#main/packages/nuxt
 npm: '@smart-state/nuxt'
 icon: ''
