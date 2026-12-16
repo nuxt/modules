@@ -1,0 +1,17 @@
+name: logbrew
+description: Error tracking, page views, and server request tracing with LogBrew
+repo: LogBrewCo/sdk#main/js/logbrew-nuxt
+npm: '@logbrew/nuxt'
+icon: logbrew.svg
+github: https://github.com/LogBrewCo/sdk
+website: https://docs.logbrew.co/guides/nuxt
+learn_more: https://logbrew.co/en
+category: Monitoring & Logging
+type: 3rd-party
+maintainers:
+  - name: LogBrew
+    github: LogBrewCo
+compatibility:
+  nuxt: '>=4.0.0'
+  requires: {}
+mcp: https://logbrew.co/mcp
