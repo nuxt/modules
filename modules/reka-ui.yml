@@ -3,7 +3,7 @@ description: >-
   Vue port of Radix UI Primitives. An open-source UI component library for
   building high-quality, accessible design systems and web apps.
 repo: unovue/reka-ui
-npm: reka-ui
+npm: reka-ui-monorepo
 icon: reka-ui.svg
 github: https://github.com/unovue/reka-ui
 website: https://www.reka-ui.com/
