@@ -1,0 +1,16 @@
+name: grades
+description: Show Google reviews and reviews from other sites with a Grades.com review widget (rating badge, carousel, grid, list, floating badge).
+repo: smart-sites/nuxt-grades-reviews
+npm: '@gradescom/nuxt'
+icon: grades.svg
+github: https://github.com/smart-sites/nuxt-grades-reviews
+website: https://www.grades.com/integrations
+learn_more: https://www.grades.com/widgets
+category: Widgets & Embeds
+type: 3rd-party
+maintainers:
+  - name: Grades.com
+    github: mikemelen
+compatibility:
+  nuxt: '>=3.0.0'
+  requires: {}
