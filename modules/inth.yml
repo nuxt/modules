@@ -1,0 +1,22 @@
+name: inth
+description: >-
+  Consent management platform with a server-rendered cookie banner, managed
+  regional policies and hosted consent records.
+repo: inthhq/inth#main/packages/sdk/nuxt
+npm: '@inth/nuxt'
+icon: inth.png
+github: https://github.com/inthhq/inth
+website: https://inth.com/docs/sdk/nuxt/quickstart
+learn_more: https://inth.com
+category: Security
+type: 3rd-party
+maintainers:
+  - name: Christopher Burns
+    github: BurnedChris
+    twitter: burnedchris
+  - name: Kaylee
+    github: KayleeWilliams
+    twitter: kaylee_dev
+compatibility:
+  nuxt: ^3.0.0 || ^4.0.0
+  requires: {}
