@@ -1,0 +1,22 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="movk-l" x1="22" y1="36" x2="104" y2="212" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="55%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#3730A3" />
+    </linearGradient>
+    <linearGradient id="movk-r" x1="218" y1="36" x2="136" y2="212" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="60%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#3730A3" />
+    </linearGradient>
+    <linearGradient id="movk-c" x1="120" y1="22" x2="120" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+  <path d="M 32 48 C 29 34 44 25 54 37 L 104 128 C 108 135 108 144 104 151 L 74 204 C 67 215 51 214 45 202 L 20 140 C 17 133 17 125 19 118 Z" fill="url(#movk-l)" />
+  <path d="M 208 48 C 211 34 196 25 186 37 L 136 128 C 132 135 132 144 136 151 L 166 204 C 173 215 189 214 195 202 L 220 140 C 223 133 223 125 221 118 Z" fill="url(#movk-r)" />
+  <path d="M 113 27 C 117 20 123 20 127 27 L 154 72 C 157 77 157 83 154 88 L 127 133 C 123 140 117 140 113 133 L 86 88 C 83 83 83 77 86 72 Z" fill="url(#movk-c)" />
+  <path d="M 120 26 L 151 78 L 120 92 L 89 78 Z" fill="#FFFFFF" opacity="0.18" />
+</svg>

@@ -1,0 +1,20 @@
+name: movk
+description: >-
+  Schema-driven forms (Zod v4), configurable data tables, standalone UI
+  components, theming, composables, and API integration with auth, streaming,
+  and file transfer.
+repo: mhaibaraai/movk-nuxt
+npm: '@movk/nuxt'
+icon: movk.svg
+github: https://github.com/mhaibaraai/movk-nuxt
+website: https://nuxt.mhaibaraai.me
+learn_more: ''
+category: UI Components
+type: 3rd-party
+maintainers:
+  - name: mhaibaraai
+    github: mhaibaraai
+compatibility:
+  nuxt: '>=4.2.0'
+  requires: {}
+mcp: https://nuxt.mhaibaraai.me/mcp
