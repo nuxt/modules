@@ -1,0 +1,16 @@
+name: vue-solana
+description: Nuxt module for Solana applications.
+repo: vue-solana/vue-solana#main/packages/nuxt
+npm: '@vue-solana/nuxt'
+icon: vue-solana.png
+github: https://github.com/vue-solana/vue-solana
+website: https://vue-solana-docs.vercel.app/packages/nuxt
+learn_more: https://vue-solana-docs.vercel.app/getting-started
+category: Devtools
+type: 3rd-party
+maintainers:
+  - name: vue-solana
+    github: vue-solana
+compatibility:
+  nuxt: '>=3.0.0'
+  requires: {}
