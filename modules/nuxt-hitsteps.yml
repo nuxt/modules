@@ -1,0 +1,18 @@
+name: nuxt-hitsteps
+description: >-
+  Hitsteps web analytics as a Nuxt module: one-time install of the standard
+  loader with automatic SPA route tracking
+repo: Hitsteps/nuxt-hitsteps
+npm: nuxt-hitsteps
+icon: ''
+github: https://github.com/Hitsteps/nuxt-hitsteps
+website: https://github.com/Hitsteps/nuxt-hitsteps
+learn_more: ''
+category: Analytics
+type: 3rd-party
+maintainers:
+  - name: Hitsteps
+    github: Hitsteps
+compatibility:
+  nuxt: '>=3.0.0'
+  requires: {}
