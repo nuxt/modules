@@ -11,7 +11,7 @@ learn_more: ''
 category: UI Components
 type: 3rd-party
 maintainers:
-  - name: kurashina-design
+  - name: Tomohiro Kaneda
     github: kurashina-design
 compatibility:
   nuxt: '>=4.0.0'
