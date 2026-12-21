@@ -13,6 +13,7 @@ type: 3rd-party
 maintainers:
   - name: Aleksey Pleshkov
     github: AlekseyPleshkov
+    twitter: AlekseyPleshkov
 compatibility:
   nuxt: ^2.0.0
   requires: {}
