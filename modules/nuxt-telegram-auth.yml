@@ -4,7 +4,7 @@ repo: halitsever/nuxt-telegram-auth
 npm: nuxt-telegram-auth
 icon: nuxt-telegram-auth.png
 github: https://github.com/halitsever/nuxt-telegram-auth
-website: https://halitsever.github.io/nuxt-telegram-auth
+website: https://projects.halit.org/nuxt-telegram-auth/
 learn_more: ''
 category: Authentication
 type: 3rd-party

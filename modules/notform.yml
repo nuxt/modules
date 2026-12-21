@@ -14,5 +14,5 @@ maintainers:
     twitter: favorodera
     avatar: https://avatars.githubusercontent.com/favorodera?v=4
 compatibility:
-  nuxt: '>=4.0.0'
+  nuxt: ^4.0.0
   requires: {}
