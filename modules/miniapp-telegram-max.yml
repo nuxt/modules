@@ -1,0 +1,18 @@
+name: miniapp-telegram-max
+description: >-
+  Telegram and MAX Mini Apps: one SSR-safe API for both messengers and the plain
+  website, plus init data validation on the server
+repo: smotim/nuxt-miniapp-telegram-max
+npm: nuxt-miniapp-telegram-max
+icon: ''
+github: https://github.com/smotim/nuxt-miniapp-telegram-max
+website: https://github.com/smotim/nuxt-miniapp-telegram-max
+learn_more: https://core.telegram.org/bots/webapps
+category: Mobile & Desktop
+type: 3rd-party
+maintainers:
+  - name: Timofei Smolin
+    github: smotim
+compatibility:
+  nuxt: ^4.0.0
+  requires: {}
