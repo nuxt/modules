@@ -14,5 +14,5 @@ maintainers:
   - name: Timofei Smolin
     github: smotim
 compatibility:
-  nuxt: '>=4.0.0'
+  nuxt: ^4.0.0
   requires: {}
