@@ -1,0 +1,19 @@
+name: sitecms
+description: >-
+  Connects your site to sitecms, a hosted Swedish headless CMS, with composables
+  for pages, posts and collections, live preview, cookie-free analytics and
+  schema sync. Free mode included, with SEO scores. 
+repo: oskarostlind/sitecms#main/packages/sitecms-nuxt
+npm: sitecms-nuxt
+icon: ''
+github: https://github.com/oskarostlind/sitecms
+website: https://sitecms.se/docs/lagga-till-cms-i-nuxt
+learn_more: https://sitecms.se
+category: CMS & Content
+type: 3rd-party
+maintainers:
+  - name: Oskar Östlind
+    github: oskarostlind
+compatibility:
+  nuxt: '>=4.0.0'
+  requires: {}
