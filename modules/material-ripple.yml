@@ -1,0 +1,16 @@
+name: material-ripple
+description: Material Design ripple effect for any element with the v-ripple directive.
+repo: justintaddei/material-ripple#master/packages/nuxt
+npm: '@material-ripple/nuxt'
+icon: material-ripple.png
+github: https://github.com/justintaddei/material-ripple
+website: https://github.com/justintaddei/material-ripple
+learn_more: ''
+category: Animation
+type: 3rd-party
+maintainers:
+  - name: justintaddei
+    github: justintaddei
+compatibility:
+  nuxt: ^4.0.0 || ^5.0.0-0
+  requires: {}
