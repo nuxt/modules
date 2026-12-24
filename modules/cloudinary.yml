@@ -6,7 +6,7 @@ icon: cloudinary.png
 github: https://github.com/nuxt-modules/cloudinary
 website: https://cloudinary.nuxtjs.org
 learn_more: https://cloudinary.com
-category: Images
+category: Images & Media
 type: community
 maintainers:
   - name: Maya Shavin
@@ -14,5 +14,5 @@ maintainers:
     twitter: MayaShavin
     bluesky: mayashavin.com
 compatibility:
-  nuxt: ^2.0.0
+  nuxt: '>=3.0.0'
   requires: {}

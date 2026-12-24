@@ -6,12 +6,12 @@ icon: nuxt-telegram-auth.png
 github: https://github.com/halitsever/nuxt-telegram-auth
 website: https://halitsever.github.io/nuxt-telegram-auth
 learn_more: ''
-category: Security
+category: Authentication
 type: 3rd-party
 maintainers:
   - name: Halit Sever
     github: halitsever
     avatar: https://avatars.githubusercontent.com/u/34791459?v=4
 compatibility:
-  nuxt: '>=3.0.0'
+  nuxt: '>=4.0.0'
   requires: {}

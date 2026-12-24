@@ -8,13 +8,13 @@ icon: nuxt-convex-module.svg
 github: https://github.com/qruto/nuxt-convex-module
 website: https://nuxt-convex-module.dev
 learn_more: https://docs.convex.dev
-category: Database
+category: Backend & Database
 type: 3rd-party
 maintainers:
   - name: Slava Razum
     github: slavarazum
     twitter: slava_razum
 compatibility:
-  nuxt: '>=4.1.0'
+  nuxt: '>=4.6.0'
   requires: {}
 mcp: https://nuxt-convex-module.dev/mcp
