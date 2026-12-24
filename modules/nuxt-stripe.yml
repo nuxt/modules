@@ -1,0 +1,18 @@
+name: nuxt-stripe
+description: >-
+  Use Stripe in server routes and in the browser through typed composables, for
+  payments, Checkout and Connect.
+repo: Shooteger/nuxt-stripe
+npm: '@shooteger/nuxt-stripe'
+icon: stripe.png
+github: https://github.com/Shooteger/nuxt-stripe
+website: https://github.com/Shooteger/nuxt-stripe
+learn_more: https://docs.stripe.com
+category: Ecommerce & Payments
+type: 3rd-party
+maintainers:
+  - name: MP
+    github: Shooteger
+compatibility:
+  nuxt: '>=3.1.0'
+  requires: {}
