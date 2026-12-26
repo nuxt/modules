@@ -9,7 +9,7 @@ learn_more: https://lomenanalytics.com
 category: Analytics
 type: 3rd-party
 maintainers:
-  - name: MrBananKaka123
+  - name: Lomen
     github: MrBananKaka123
 compatibility:
   nuxt: ^3.21.0 || ^4.0.0
