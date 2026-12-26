@@ -1,0 +1,16 @@
+name: pobo
+description: Render Pobo Page Builder product, category and article content as Vue components instead of finished HTML.
+repo: pobo-builder/pobo-render#master/packages/nuxt
+npm: '@pobo/nuxt'
+icon: pobo.png
+github: https://github.com/pobo-builder/pobo-render
+website: https://github.com/pobo-builder/pobo-render/tree/master/packages/nuxt#readme
+learn_more: https://www.pobo.space
+category: CMS & Content
+type: 3rd-party
+maintainers:
+  - name: pobo-builder
+    github: pobo-builder
+compatibility:
+  nuxt: '>=3.13.0'
+  requires: {}
