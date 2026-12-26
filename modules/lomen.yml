@@ -1,0 +1,16 @@
+name: lomen
+description: Add Lomen Analytics, hosted web analytics that sets no cookies.
+repo: MrBananKaka123/nuxt-lomen
+npm: nuxt-lomen
+icon: lomen.svg
+github: https://github.com/MrBananKaka123/nuxt-lomen
+website: https://github.com/MrBananKaka123/nuxt-lomen
+learn_more: https://lomenanalytics.com
+category: Analytics
+type: 3rd-party
+maintainers:
+  - name: MrBananKaka123
+    github: MrBananKaka123
+compatibility:
+  nuxt: ^3.21.0 || ^4.0.0
+  requires: {}
