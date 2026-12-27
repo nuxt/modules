@@ -1,0 +1,18 @@
+name: nuxt-bearoff
+description: >-
+  Publish accessible, server-rendered bear-off exercises in Nuxt with build-time
+  position checks, pip totals and printable solutions.
+repo: poyeshsoftware/nuxt-bearoff
+npm: nuxt-bearoff
+icon: ''
+github: https://github.com/poyeshsoftware/nuxt-bearoff
+website: https://github.com/poyeshsoftware/nuxt-bearoff
+learn_more: ''
+category: UI Components
+type: 3rd-party
+maintainers:
+  - name: poyeshsoftware
+    github: poyeshsoftware
+compatibility:
+  nuxt: ^4.0.0
+  requires: {}
