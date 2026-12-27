@@ -1,0 +1,18 @@
+name: nuxt-sparkray
+description: >-
+  Server-side Nitro useSparkRay() composable for SparkRay multimodal AI models
+  (image, video, audio, and text) with free USD quotes and spend-cap guards
+repo: sparkray-ai/nuxt-sparkray
+npm: nuxt-sparkray
+icon: sparkray.svg
+github: https://github.com/sparkray-ai/nuxt-sparkray
+website: https://sparkray.ai
+learn_more: https://sparkray.ai/docs
+category: AI
+type: 3rd-party
+maintainers:
+  - name: SparkRay
+    github: emerald1977
+compatibility:
+  nuxt: '>=3.13.0'
+  requires: {}
