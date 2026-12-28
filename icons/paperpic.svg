@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="32" height="32" role="img" aria-label="PaperPic"><title>PaperPic</title><defs><linearGradient id="sg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2F6BFF"/><stop offset="1" stop-color="#14C8B4"/></linearGradient>
+<clipPath id="sc"><path d="M30 14 H74 L98 38 V98 Q98 106 90 106 H30 Q22 106 22 98 V22 Q22 14 30 14 Z"/></clipPath></defs>
+<path d="M8 36 V8 H36" fill="none" stroke="#14C8B4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112 84 V112 H84" fill="none" stroke="#14C8B4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="rotate(-7 60 60) translate(60 60) scale(0.86) translate(-60 -60)">
+<path d="M30 14 H74 L98 38 V98 Q98 106 90 106 H30 Q22 106 22 98 V22 Q22 14 30 14 Z" fill="#F4F7FB"/>
+<g clip-path="url(#sc)"><path d="M10 112 L46 64 L64 86 L77 72 L110 112 Z" fill="url(#sg)"/></g>
+<circle cx="47" cy="40" r="8.5" fill="#14C8B4"/>
+<path d="M74 14 V30 Q74 38 82 38 H98 Z" fill="#B9C8E0"/><path d="M30 14 H74 L98 38 V98 Q98 106 90 106 H30 Q22 106 22 98 V22 Q22 14 30 14 Z" fill="none" stroke="#0E1626" stroke-width="4" stroke-linejoin="round"/>
+</g></svg>
