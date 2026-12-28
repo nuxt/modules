@@ -1,0 +1,18 @@
+name: taros-tarot
+description: >-
+  Deterministic 78-card tarot deck composable, daily card component, spread
+  helper, and keyless Taro's Tarot API client
+repo: TaroSchenker/nuxt-taros-tarot
+npm: nuxt-taros-tarot
+icon: ''
+github: https://github.com/TaroSchenker/nuxt-taros-tarot
+website: https://tarostarot.com/developers
+learn_more: https://tarostarot.com/tarot-card-data
+category: Widgets & Embeds
+type: 3rd-party
+maintainers:
+  - name: Taro Schenker
+    github: TaroSchenker
+compatibility:
+  nuxt: '>=3.0.0'
+  requires: {}
