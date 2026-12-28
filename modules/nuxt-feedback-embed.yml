@@ -2,8 +2,10 @@ name: nuxt-feedback-embed
 description: Adds a feedback form button component and composable.
 repo: madashti23/nuxt-feedback-embed
 npm: nuxt-feedback-embed
+icon: ''
 github: https://github.com/madashti23/nuxt-feedback-embed
 website: https://rewuu.com
+learn_more: ''
 category: Widgets & Embeds
 type: 3rd-party
 maintainers:
