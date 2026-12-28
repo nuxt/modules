@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="nf-peak1" x1="10%" y1="95%" x2="70%" y2="10%">
+      <stop offset="0%" stop-color="#0891B2" />
+      <stop offset="45%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <linearGradient id="nf-fold-left" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#064E3B" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="nf-fold-mid" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="nf-ribbon" x1="15%" y1="65%" x2="94%" y2="42%">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="28%" stop-color="#10B981" />
+      <stop offset="48%" stop-color="#4ADE80" />
+      <stop offset="68%" stop-color="#F59E0B" />
+      <stop offset="86%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+    <linearGradient id="nf-cloud-top" x1="0%" y1="30%" x2="100%" y2="70%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="46%" stop-color="#FBBF24" />
+      <stop offset="80%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(0, 85)">
+    <!-- Upper Cloud Arc (tucks BEHIND Peak 1's right slope) -->
+    <path
+      d="M 218 118 A 88 84 0 0 1 366 138"
+      fill="none"
+      stroke="url(#nf-cloud-top)"
+      stroke-width="44"
+      stroke-linecap="round"
+    />
+
+    <!-- Left Mountain Peak (teal -> mint) -->
+    <path
+      d="M 88 254 L 176 124 Q 188 108 200 124 L 244 186"
+      fill="none"
+      stroke="url(#nf-peak1)"
+      stroke-width="44"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- Subtle shadow on Peak 1 slope where Peak 2 crosses in front -->
+    <path
+      d="M 216 146 L 244 186"
+      fill="none"
+      stroke="url(#nf-fold-mid)"
+      stroke-width="44"
+      stroke-linecap="butt"
+    />
+
+    <!-- Continuous Ribbon: Base -> Peak 2 -> Valley -> Lower Cloud Lobe -->
+    <path
+      d="M 88 254 L 182 254 Q 198 254 210 238 L 256 172 Q 268 156 282 172 L 336 244 Q 354 264 382 262 A 58 56 0 0 0 366 138"
+      fill="none"
+      stroke="url(#nf-ribbon)"
+      stroke-width="44"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- Fold shadow at bottom-left U-turn -->
+    <path
+      d="M 88 254 L 166 254"
+      fill="none"
+      stroke="url(#nf-fold-left)"
+      stroke-width="44"
+      stroke-linecap="round"
+    />
+  </g>
+</svg>
