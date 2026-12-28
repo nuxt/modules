@@ -1,0 +1,20 @@
+name: hamur-ui
+description: >-
+  Accessible headless components and composables from @hamur/ui-vue,
+  auto-imported, with only the used ones bundled.
+repo: productdevbook/hamur#main/packages/ui-nuxt
+npm: '@hamur/ui-nuxt'
+icon: hamur.svg
+github: https://github.com/productdevbook/hamur
+website: https://hamur.dev
+learn_more: https://hamur.dev/nuxt
+category: UI Components
+type: 3rd-party
+maintainers:
+  - name: Wind
+    github: productdevbook
+    twitter: productdevbook
+    bluesky: productdevbook.com
+compatibility:
+  nuxt: '>=4.7.1'
+  requires: {}
