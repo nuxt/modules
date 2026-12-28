@@ -7,7 +7,7 @@ npm: vite-hub
 icon: vite-hub.svg
 github: https://github.com/vite-hub/vitehub
 website: https://vitehub.dev
-learn_more: https://vitehub.dev/docs/frameworks-hosts/nuxt
+learn_more: https://vitehub.dev/docs/frameworks/nuxt
 category: Backend & Database
 type: 3rd-party
 maintainers:
