@@ -5,7 +5,7 @@ npm: '@nuxtjs/critters'
 icon: critters.png
 github: https://github.com/nuxt-modules/critters
 website: https://github.com/nuxt-modules/critters
-learn_more: https://github.com/danielroe/beasties
+learn_more: https://github.com/made-in-common/beasties
 category: Performance
 type: community
 maintainers:

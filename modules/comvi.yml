@@ -13,6 +13,7 @@ type: 3rd-party
 maintainers:
   - name: Eugene Balabai
     github: EugeneBalabai
+    twitter: BalabaiEugene
 compatibility:
-  nuxt: ^3.0.0 || ^4.0.0
+  nuxt: ^3.12.3 || ^4.0.0
   requires: {}

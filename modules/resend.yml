@@ -11,7 +11,7 @@ type: 3rd-party
 maintainers:
   - name: Nicolas Hedger
     github: nhedger
-    twitter: nicolashedger
+    twitter: nhedger
     bluesky: hedger.ch
 compatibility:
   nuxt: '>=3.0.0'
