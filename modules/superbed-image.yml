@@ -9,7 +9,7 @@ learn_more: https://github.com/zkdfbb/superbed-integrations/tree/main/commerce-f
 category: Images & Media
 type: 3rd-party
 maintainers:
-  - name: zkdfbb
+  - name: digua
     github: zkdfbb
 compatibility:
   nuxt: ^3.17.0 || ^4.0.0
