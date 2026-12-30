@@ -1,0 +1,16 @@
+name: superbed-image
+description: Responsive images from the Superbed CDN with resize, fit, format, and quality.
+repo: zkdfbb/superbed-integrations#main/commerce-frameworks/packages/nuxt
+npm: nuxt-superbed-image
+icon: ''
+github: https://github.com/zkdfbb/superbed-integrations
+website: https://github.com/zkdfbb/superbed-integrations/tree/main/commerce-frameworks/packages/nuxt
+learn_more: https://github.com/zkdfbb/superbed-integrations/tree/main/commerce-frameworks/packages/nuxt
+category: Images & Media
+type: 3rd-party
+maintainers:
+  - name: digua
+    github: zkdfbb
+compatibility:
+  nuxt: ^3.17.0 || ^4.0.0
+  requires: {}
