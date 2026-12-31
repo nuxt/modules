@@ -9,7 +9,7 @@ learn_more: ''
 category: CMS & Content
 type: 3rd-party
 maintainers:
-  - name: alhemyo
+  - name: Vanja Sheremetkoski
     github: alhemyo
 compatibility:
   nuxt: '>=4.0.0'
