@@ -1,0 +1,17 @@
+name: nuxt-alchemy
+description: Git-based inline content editor
+repo: alhemyo/nuxt-alchemy
+npm: nuxt-alchemy
+icon: nuxt-alchemy.svg
+github: https://github.com/alhemyo/nuxt-alchemy
+website: https://alchemy.alhemyos.com
+learn_more: ''
+category: CMS & Content
+type: 3rd-party
+maintainers:
+  - name: alhemyo
+    github: alhemyo
+compatibility:
+  nuxt: '>=4.0.0'
+  requires:
+    content: true
