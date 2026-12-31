@@ -5,7 +5,7 @@ npm: '@notform/nuxt'
 icon: notform.svg
 github: https://github.com/favorodera/notform
 website: https://notform.favorodera.dev/
-learn_more: https://notform.favorodera.dev/docs/getting-started/nuxt-module
+learn_more: https://notform.favorodera.dev/docs/get-started/nuxt
 category: Forms & Validation
 type: 3rd-party
 maintainers:
@@ -14,5 +14,6 @@ maintainers:
     twitter: favorodera
     avatar: https://avatars.githubusercontent.com/favorodera?v=4
 compatibility:
-  nuxt: '>=4.0.0'
+  nuxt: ^4.0.0
   requires: {}
+mcp: https://notform.favorodera.dev/mcp
