@@ -1,0 +1,18 @@
+name: qookie
+description: >-
+  Cookie consent banner and preferences dialog, built with the GDPR and
+  Nigeria's data protection rules in mind
+repo: tochukwu19/qookie-consent#main/packages/nuxt
+npm: '@qookie-consent/nuxt'
+icon: ''
+github: https://github.com/tochukwu19/qookie-consent
+website: https://github.com/tochukwu19/qookie-consent
+learn_more: ''
+category: Security
+type: 3rd-party
+maintainers:
+  - name: tochukwu19
+    github: tochukwu19
+compatibility:
+  nuxt: ^3.0.0 || ^4.0.0
+  requires: {}
