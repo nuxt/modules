@@ -11,8 +11,9 @@ learn_more: ''
 category: Security
 type: 3rd-party
 maintainers:
-  - name: tochukwu19
+  - name: Tee
     github: tochukwu19
+    twitter: justescanorr
 compatibility:
   nuxt: ^3.0.0 || ^4.0.0
   requires: {}
