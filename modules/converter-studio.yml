@@ -1,0 +1,18 @@
+name: converter-studio
+description: >-
+  Convert HEIC and RAW photos, Office documents, PDFs, audio and video with
+  Converter Studio, in server routes or through a guarded upload route.
+repo: tariksucu/nuxt-converter-studio
+npm: nuxt-converter-studio
+icon: converter-studio.svg
+github: https://github.com/tariksucu/nuxt-converter-studio
+website: https://converter.studio/developers
+learn_more: https://converter.studio
+category: Images & Media
+type: 3rd-party
+maintainers:
+  - name: tariksucu
+    github: tariksucu
+compatibility:
+  nuxt: ^4.0.0
+  requires: {}
