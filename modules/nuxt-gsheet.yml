@@ -6,8 +6,8 @@ repo: narr07/nuxt-gsheet#master
 npm: nuxt-gsheet
 icon: gsheet.svg
 github: https://github.com/narr07/nuxt-gsheet
-website: https://nuxtgsheet.permadi.dev
-learn_more: https://nuxtgsheet.permadi.dev
+website: https://nuxtgsheet.permadi.dev/en/
+learn_more: https://nuxtgsheet.permadi.dev/en/
 category: Backend & Database
 type: 3rd-party
 maintainers:
