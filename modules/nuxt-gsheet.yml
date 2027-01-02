@@ -1,0 +1,18 @@
+name: nuxt-gsheet
+description: >-
+  Read and write Google Sheets through a cached server proxy, with composables,
+  a table component, and a DevTools dashboard.
+repo: narr07/nuxt-gsheet#master
+npm: nuxt-gsheet
+icon: gsheet.svg
+github: https://github.com/narr07/nuxt-gsheet
+website: https://nuxtgsheet.permadi.dev/en/
+learn_more: https://nuxtgsheet.permadi.dev/en/
+category: Backend & Database
+type: 3rd-party
+maintainers:
+  - name: Dinar, Permadi
+    github: narr07
+compatibility:
+  nuxt: '>=3.10.0'
+  requires: {}
