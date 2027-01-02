@@ -1,11 +1,13 @@
 name: nuxt-pdf-kit
-description: PDF viewer with search, thumbnails, table of contents, annotations, and a configurable toolbar, built with Nuxt UI
+description: >-
+  PDF viewer with search, thumbnails, table of contents, annotations, and a
+  configurable toolbar, built with Nuxt UI
 repo: narr07/nuxt-pdf-kit#master
 npm: nuxt-pdf-kit
 icon: pdf-kit.svg
 github: https://github.com/narr07/nuxt-pdf-kit
-website: https://nuxtpdfkit.permadi.dev
-learn_more: https://nuxtpdfkit.permadi.dev
+website: https://nuxtpdfkit.permadi.dev/en
+learn_more: https://nuxtpdfkit.permadi.dev/en
 category: UI Components
 type: 3rd-party
 maintainers:
